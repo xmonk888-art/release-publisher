@@ -1,5 +1,12 @@
 # 版本记录
 
+## 1.2.1 · 2026-12-02
+
+- Agent Skill 首次完整发布前，分别验收双语介绍和安装包。双语介绍须涵盖首图、工作流程、实测示例、安装与下载入口。
+- 发布后单独记录公开页面和 ZIP 下载的结果。
+
+First full Agent Skill releases now require separate pre-publication checks for the bilingual introduction and installation package. Verify the public pages and ZIP download independently after release.
+
 ## 1.2.0 · 2026-11-18
 
 - 发布前比较基线与候选，按用户可见影响判断更新范围；重大变化不只看版本号。

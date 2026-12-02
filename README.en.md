@@ -8,21 +8,21 @@ Turn an existing **Agent Skill or Windows desktop app** into a GitHub release re
 
 <a id="latest-release"></a>
 
-> **Latest version · v1.2.0**
+> **Latest version · v1.2.1**
 >
-> Assess user-visible changes before deciding which docs and visuals need updates. Reuse accurate graphics and rebuild affected core flows. Verify bilingual pages, installation links, ZIPs, and releases together.
+> Before publishing an Agent Skill for the first time, verify the bilingual introduction and installation package. After publication, check the pages, images, install links, and ZIP download separately.
 >
-> [Download the update](https://github.com/xmonk888-art/release-publisher/releases/download/v1.2.0/release-publisher-v1.2.0.zip) · [Full release notes](https://github.com/xmonk888-art/release-publisher/releases/tag/v1.2.0)
+> [Download the update](https://github.com/xmonk888-art/release-publisher/releases/download/v1.2.1/release-publisher-v1.2.1.zip) · [Full release notes](https://github.com/xmonk888-art/release-publisher/releases/tag/v1.2.1)
 
 ## Install and invoke
 
 **Copy into a Codex conversation:**
 
 ```text
-Use skill-installer to install release-publisher v1.2.0 from https://github.com/xmonk888-art/release-publisher/tree/v1.2.0. The skill is at the repository root: --repo xmonk888-art/release-publisher --ref v1.2.0 --path . --name release-publisher. Inspect and back up an existing installation, preserve customizations, and verify SKILL.md declares 1.2.0. If repository download fails, extract and install https://github.com/xmonk888-art/release-publisher/releases/download/v1.2.0/release-publisher-v1.2.0.zip. Keep runtime resources and the accurate Chinese interface description. Report the actual path, version, discovery result, and refresh requirements. Perform only a read-only invocation check; do not publish a project.
+Use skill-installer to install release-publisher v1.2.1 from https://github.com/xmonk888-art/release-publisher/tree/v1.2.1. The skill is at the repository root: --repo xmonk888-art/release-publisher --ref v1.2.1 --path . --name release-publisher. Inspect and back up an existing installation, preserve customizations, and verify SKILL.md declares 1.2.1. If repository download fails, extract and install https://github.com/xmonk888-art/release-publisher/releases/download/v1.2.1/release-publisher-v1.2.1.zip. Keep runtime resources and the accurate Chinese interface description. Report the actual path, version, discovery result, and refresh requirements. Perform only a read-only invocation check; do not publish a project.
 ```
 
-Alternatively, [download the standalone ZIP](https://github.com/xmonk888-art/release-publisher/releases/download/v1.2.0/release-publisher-v1.2.0.zip) and extract `release-publisher/`. Use the client's supported skill directory and inspect existing versions and customizations. In Claude Code, follow its supported skill setup; in WorkBuddy, upload the skill ZIP through Add skill → Upload skill and confirm activation. Other clients and a second computer have not been tested; verify actual discovery on the target machine.
+Alternatively, [download the standalone ZIP](https://github.com/xmonk888-art/release-publisher/releases/download/v1.2.1/release-publisher-v1.2.1.zip) and extract `release-publisher/`. Use the client's supported skill directory and inspect existing versions and customizations. In Claude Code, follow its supported skill setup; in WorkBuddy, upload the skill ZIP through Add skill → Upload skill and confirm activation. Other clients and a second computer have not been tested; verify actual discovery on the target machine.
 
 In Codex, invoke `$release-publisher` and confirm the current conversation has read the updated instructions. Example:
 
@@ -53,6 +53,7 @@ Lock the baseline, candidate, version, and authorization. Map important changes 
 | --- | --- |
 | Prepare a candidate | Local preview, package, and checks, clearly labeled as a candidate |
 | Update the project page | Specified docs and assets, verified on the public page |
+| First full Agent Skill release | Check both language editions, the hero, workflow, and tested example before release; verify the public pages and ZIP separately |
 | Publish a new version | Commit, tag, release, and asset alignment; public download verification |
 
 Fix failed candidate checks and verify again. Keep work local when upload is not authorized. Retain old releases, tags, and evidence attribution. This skill provides instructions and relies on the host assistant, software, account access, and tools.
