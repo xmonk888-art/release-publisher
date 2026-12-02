@@ -4,7 +4,7 @@
 
 Turn an existing **Agent Skill or Windows desktop app** into a GitHub release readers can understand, install, and verify. When capabilities change, keep the explanation, usage, visuals, and package aligned.
 
-<p align="center"><a href="assets/v1.2.0/release-flow-en.svg"><picture><source media="(max-width: 600px)" srcset="assets/v1.2.0/release-flow-en-mobile.png"><img src="assets/v1.2.0/release-flow-en.png" alt="Assess changes, plan docs and visuals, verify a candidate, publish as authorized, and check public downloads." width="960"></picture></a></p>
+<p align="center"><a href="assets/overview/release-flow-en.svg"><picture><source media="(max-width: 600px)" srcset="assets/overview/release-flow-en-mobile.png"><img src="assets/overview/release-flow-en.png" alt="Assess changes, plan docs and visuals, verify a candidate, publish as authorized, and check public downloads." width="960"></picture></a></p>
 
 <a id="latest-release"></a>
 

@@ -4,7 +4,7 @@
 
 把已有的 **Agent Skill 或 Windows 桌面软件** 整理成可审阅、可发布、可核验的 GitHub 发行。功能变了，介绍、用法、配图和下载包也一起跟上。
 
-<p align="center"><a href="assets/v1.2.0/release-flow-zh.svg"><picture><source media="(max-width: 600px)" srcset="assets/v1.2.0/release-flow-zh-mobile.png"><img src="assets/v1.2.0/release-flow-zh.png" alt="按功能变化规划介绍和配图，检查候选，按授权发布并核验公开下载。" width="960"></picture></a></p>
+<p align="center"><a href="assets/overview/release-flow-zh.svg"><picture><source media="(max-width: 600px)" srcset="assets/overview/release-flow-zh-mobile.png"><img src="assets/overview/release-flow-zh.png" alt="按功能变化规划介绍和配图，检查候选，按授权发布并核验公开下载。" width="960"></picture></a></p>
 
 <a id="latest-release"></a>
 
