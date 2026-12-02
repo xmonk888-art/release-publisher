@@ -8,21 +8,21 @@ Turn an existing **Agent Skill or Windows desktop app** into a GitHub release re
 
 <a id="latest-release"></a>
 
-> **Latest version · v1.2.1**
+> **Latest version · v1.2.2**
 >
-> Before publishing an Agent Skill for the first time, verify the bilingual introduction and installation package. After publication, check the pages, images, install links, and ZIP download separately.
+> For a complete Agent Skill release, test the copyable installation prompt, check the rendered workflow and examples, and compare the actual ZIP with the reviewed release tree.
 >
-> [Download the update](https://github.com/xmonk888-art/release-publisher/releases/download/v1.2.1/release-publisher-v1.2.1.zip) · [Full release notes](https://github.com/xmonk888-art/release-publisher/releases/tag/v1.2.1)
+> [Download the update](https://github.com/xmonk888-art/release-publisher/releases/download/v1.2.2/release-publisher-v1.2.2.zip) · [Full release notes](https://github.com/xmonk888-art/release-publisher/releases/tag/v1.2.2)
 
 ## Install and invoke
 
 **Copy into a Codex conversation:**
 
 ```text
-Use skill-installer to install release-publisher v1.2.1 from https://github.com/xmonk888-art/release-publisher/tree/v1.2.1. The skill is at the repository root: --repo xmonk888-art/release-publisher --ref v1.2.1 --path . --name release-publisher. Inspect and back up an existing installation, preserve customizations, and verify SKILL.md declares 1.2.1. If repository download fails, extract and install https://github.com/xmonk888-art/release-publisher/releases/download/v1.2.1/release-publisher-v1.2.1.zip. Keep runtime resources and the accurate Chinese interface description. Report the actual path, version, discovery result, and refresh requirements. Perform only a read-only invocation check; do not publish a project.
+Use skill-installer to install release-publisher v1.2.2 from https://github.com/xmonk888-art/release-publisher/tree/v1.2.2. The skill is at the repository root: --repo xmonk888-art/release-publisher --ref v1.2.2 --path . --name release-publisher --method download. Inspect and back up an existing installation, preserve customizations, and verify SKILL.md declares 1.2.2. If repository download fails, extract and install https://github.com/xmonk888-art/release-publisher/releases/download/v1.2.2/release-publisher-v1.2.2.zip. Keep runtime resources and the accurate Chinese interface description. Report the actual path, version, discovery result, and refresh requirements. Perform only a read-only invocation check; do not publish a project.
 ```
 
-Alternatively, [download the standalone ZIP](https://github.com/xmonk888-art/release-publisher/releases/download/v1.2.1/release-publisher-v1.2.1.zip) and extract `release-publisher/`. Use the client's supported skill directory and inspect existing versions and customizations. In Claude Code, follow its supported skill setup; in WorkBuddy, upload the skill ZIP through Add skill → Upload skill and confirm activation. Other clients and a second computer have not been tested; verify actual discovery on the target machine.
+Alternatively, [download the standalone ZIP](https://github.com/xmonk888-art/release-publisher/releases/download/v1.2.2/release-publisher-v1.2.2.zip) and extract `release-publisher/`. Use the client's supported skill directory and inspect existing versions and customizations. In Claude Code, follow its supported skill setup; in WorkBuddy, upload the skill ZIP through Add skill → Upload skill and confirm activation. Other clients and a second computer have not been tested; verify actual discovery on the target machine.
 
 In Codex, invoke `$release-publisher` and confirm the current conversation has read the updated instructions. Example:
 
@@ -58,6 +58,12 @@ Lock the baseline, candidate, version, and authorization. Map important changes 
 
 Fix failed candidate checks and verify again. Keep work local when upload is not authorized. Retain old releases, tags, and evidence attribution. This skill provides instructions and relies on the host assistant, software, account access, and tools.
 
+## Before you publish an Agent Skill
+
+Copy and test the install instructions in each language. Check the workflow and actual example images at desktop and mobile widths. Unpack the same ZIP that will be uploaded, then compare its bilingual pages, artwork, and runtime files with the reviewed release tree. After publishing, run the installation from the public tag and download the ZIP again.
+
+[Release checklist](references/skill-package.md#完整发布的放行检查) · [ZIP content checker](scripts/check_skill_release.py)
+
 ## Capabilities and deliverables
 
 | Capability | Outputs and verification |
@@ -68,6 +74,12 @@ Fix failed candidate checks and verify again. Keep work local when upload is not
 | GitHub release and verification | Commits, tags, releases, assets, public-page checks, hashes, and recovery records |
 
 ## Case studies
+
+### Product PPT v1.0.1
+
+The bilingual pages, static workflow diagrams, three PowerPoint sample slides, and copyable prompts shipped together. The public ZIP was downloaded and verified, and the pinned install command installed all 37 files in an isolated Codex project.
+
+[Product PPT release](https://github.com/xmonk888-art/product-ppt/releases/tag/v1.0.1) · [Product PPT skill overview](https://github.com/xmonk888-art/product-ppt/blob/v1.0.1/docs/README.en.md)
 
 ### Project Manager v1.3.0: feature docs and release synchronization
 

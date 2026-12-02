@@ -8,11 +8,11 @@
 
 <a id="latest-release"></a>
 
-> **最新版 · v1.2.1**
+> **最新版 · v1.2.2**
 >
-> 首发 Agent Skill 时，先验收双语图文介绍和安装包，再按授权公开。上线后分别核对页面、图片、安装入口和 ZIP 下载。
+> 完整发布 Agent Skill 时，实测安装话术、查看流程图与案例，并把实际 ZIP 解包对照已审阅的发布文件。
 >
-> [下载新版](https://github.com/xmonk888-art/release-publisher/releases/download/v1.2.1/release-publisher-v1.2.1.zip) · [完整更新说明](https://github.com/xmonk888-art/release-publisher/releases/tag/v1.2.1)
+> [下载新版](https://github.com/xmonk888-art/release-publisher/releases/download/v1.2.2/release-publisher-v1.2.2.zip) · [完整更新说明](https://github.com/xmonk888-art/release-publisher/releases/tag/v1.2.2)
 
 <a id="安装与调用"></a>
 
@@ -21,10 +21,10 @@
 **复制到 Codex 对话即可发起安装：**
 
 ```text
-请使用 skill-installer，从 https://github.com/xmonk888-art/release-publisher/tree/v1.2.1 安装发布助手 release-publisher v1.2.1。技能位于仓库根目录，安装器参数为 --repo xmonk888-art/release-publisher --ref v1.2.1 --path . --name release-publisher。先检查并备份已有同名技能，保留自定义内容，核对 SKILL.md 版本为 1.2.1。若仓库下载失败，改用 https://github.com/xmonk888-art/release-publisher/releases/download/v1.2.1/release-publisher-v1.2.1.zip 解压安装。保留运行资源和准确的中文界面说明。安装后报告实际路径、版本、技能识别和刷新要求，只做只读调用检查，暂不发布任何项目。
+请使用 skill-installer，从 https://github.com/xmonk888-art/release-publisher/tree/v1.2.2 安装发布助手 release-publisher v1.2.2。技能位于仓库根目录，安装器参数为 --repo xmonk888-art/release-publisher --ref v1.2.2 --path . --name release-publisher --method download。先检查并备份已有同名技能，保留自定义内容，核对 SKILL.md 版本为 1.2.2。若仓库下载失败，改用 https://github.com/xmonk888-art/release-publisher/releases/download/v1.2.2/release-publisher-v1.2.2.zip 解压安装。保留运行资源和准确的中文界面说明。安装后报告实际路径、版本、技能识别和刷新要求，只做只读调用检查，暂不发布任何项目。
 ```
 
-也可[下载单技能 ZIP](https://github.com/xmonk888-art/release-publisher/releases/download/v1.2.1/release-publisher-v1.2.1.zip)，解压得到 `release-publisher/`。按当前客户端实际支持的技能目录安装，检查同名版本和自定义内容。Claude Code 使用其支持的技能导入方式；WorkBuddy 按“添加技能 → 上传技能”导入 ZIP 并确认启用。其他客户端与第二台电脑未实测，实际识别结果以目标机为准。
+也可[下载单技能 ZIP](https://github.com/xmonk888-art/release-publisher/releases/download/v1.2.2/release-publisher-v1.2.2.zip)，解压得到 `release-publisher/`。按当前客户端实际支持的技能目录安装，检查同名版本和自定义内容。Claude Code 使用其支持的技能导入方式；WorkBuddy 按“添加技能 → 上传技能”导入 ZIP 并确认启用。其他客户端与第二台电脑未实测，实际识别结果以目标机为准。
 
 安装后，Codex 可用 `$release-publisher`，并确认当前会话已读取新版规则。新任务示例：
 
@@ -61,6 +61,12 @@
 
 候选未通过先修正再检查；未获上传授权时保留在本地。已有版本、标签和历史证据保留原归属。Skill 是执行规范，依赖当前助手、软件、账号和工具环境。
 
+## 发布前检查
+
+从中英文页面复制安装话术并试装，在桌面和手机上检查流程图与实测示例，再解压待上传的 ZIP，核对包内双语页面、图文和运行文件。发布后从公开标签重新试装，并实际下载同版 ZIP。
+
+[完整发布检查](references/skill-package.md#完整发布的放行检查) · [ZIP 内容比对脚本](scripts/check_skill_release.py)
+
 ## 功能与交付物
 
 | 能力 | 交付物与检查 |
@@ -73,6 +79,12 @@
 <a id="实际案例"></a>
 
 ## 实际案例
+
+### Product PPT v1.0.1
+
+双语介绍、静态流程图、三张 PowerPoint 实测样稿和可复制的安装话术随同一版 ZIP 发布。公开 ZIP 核验通过，按固定标签安装在独立 Codex 项目中取得完整 37 个文件。
+
+[Product PPT 发布说明](https://github.com/xmonk888-art/product-ppt/releases/tag/v1.0.1) · [Product PPT 技能介绍](https://github.com/xmonk888-art/product-ppt/blob/v1.0.1/docs/README.md)
 
 ### 项目管家 v1.3.0：新功能图文与发行同步
 

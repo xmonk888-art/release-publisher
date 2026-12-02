@@ -1,5 +1,13 @@
 # 版本记录
 
+## 1.2.2 · 2026-12-02
+
+- 分别验证可复制安装话术、完整试装、流程图实际渲染和最终 ZIP 内的双语发布材料。
+- 新增只读 ZIP 内容比对，可检查归档文件、图文及固定版本安装入口是否与候选相符。
+- 公开后分别记录网页、安装和附件核验结果。
+
+Verify copyable installation prompts, isolated full installation, actual graphic rendering, and bilingual materials in the final ZIP. The read-only ZIP checker compares the staged Skill with the release archive.
+
 ## 1.2.1 · 2026-12-02
 
 - Agent Skill 首次完整发布前，分别验收双语介绍和安装包。双语介绍须涵盖首图、工作流程、实测示例、安装与下载入口。
